@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>دعوة زفاف</title>
+
+    <!-- خط عربي -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome للأيقونات -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- مكتبة الألعاب النارية -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <!-- ملف التصميم -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ===================================== -->
+    <!-- شاشة البداية -->
+    <!-- ===================================== -->
+
+    <section id="startPage">
+
+        <!-- ضع صورة الخلفية هنا -->
+        <!-- اسم الملف background.jpg -->
+
+        <div class="overlay">
+
+            <h3>
+                بسم الله الرحمن الرحيم
+            </h3>
+
+            <h1>
+                دعوة زفاف
+            </h1>
+
+            <p>
+
+                يشرفنا ويسعدنا دعوتكم
+                لمشاركتنا أجمل لحظات حياتنا
+
+            </p>
+
+            <button id="startBtn">
+
+                ✨ ابدأ
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- ===================================== -->
+    <!-- صفحة الدعوة -->
+    <!-- ===================================== -->
+
+    <section id="invitePage">
+
+        <div class="overlay2">
+
+            <h1 class="names">
+
+                هادي
+
+                <span>🤍</span>
+
+                هدير 
+
+            </h1>
+
+            <h2>
+
+                يسرنا دعوتكم لحضور حفل زفافنا
+
+            </h2>
+
+
+
+
+
+            <div class="card">
+
+                <i class="fa-solid fa-calendar-days"></i>
+
+                <h3>
+
+                    التاريخ
+
+                </h3>
+
+                <p>
+
+                    السيت
+
+                    18 يوليو 2026
+
+                </p>
+
+            </div>
+
+
+
+
+
+            <div class="card">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <h3>
+
+                    الوقت
+
+                </h3>
+
+                <p>
+
+                    الساعة 8:00 مساءً
+
+                </p>
+
+            </div>
+
+
+
+
+
+            <div class="card">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <h3>
+
+                    المكان
+
+                </h3>
+
+                <p>
+
+                    قاعة ايلورا
+                     نادي بانورما 6 اكتوبر بصلاح سالم 
+
+                </p>
+
+            </div>
+
+
+
+
+
+            <!-- رابط خرائط جوجل -->
+
+            <a
+
+                class="btn"
+
+                href="https://maps.app.goo.gl/9CufBNjtSr2p2JZW6"
+
+                target="_blank">
+
+                📍 الوصول للموقع
+
+            </a>
+
+
+
+    <!-- ===================================== -->
+    <!-- الموسيقى -->
+    <!-- ضع music.mp3 -->
+    <!-- ===================================== -->
+
+    <audio id="music">
+
+        <source src="m.m4a" type="audio/mpeg">
+
+    </audio>
+
+
+
+    <!-- ===================================== -->
+    <!-- صوت البداية -->
+    <!-- ضع start.mp3 -->
+    <!-- ===================================== -->
+
+    <audio id="startSound">
+
+        <source src="start.mp3" type="audio/mpeg">
+
+    </audio>
+
+
+
+
+
+
+
+    <!-- ===================================== -->
+    <!-- صوت الألعاب النارية -->
+    <!-- ضع fireworks.mp3 -->
+    <!-- ===================================== -->
+
+    <audio id="fireSound">
+
+        <source src="f.m4a" type="audio/mpeg">
+
+    </audio>
+
+
+
+
+
+
+
+    <!-- ملف الجافاسكربت -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,591 @@
+/* =====================================================
+   Wedding Invitation
+   style.css
+====================================================== */
+
+/* ===========================
+   إعدادات عامة
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Cairo',sans-serif;
+
+    overflow:hidden;
+
+    background:#000;
+
+}
+
+
+/* ===========================
+   الصفحة الأولى
+=========================== */
+
+#startPage{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background-image:url("background.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+/* طبقة شفافة */
+
+.overlay{
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.55);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+
+/* ===========================
+   النصوص
+=========================== */
+
+.overlay h3{
+
+    color:#ffffff;
+
+    font-size:26px;
+
+    margin-bottom:25px;
+
+    letter-spacing:1px;
+
+}
+
+.overlay h1{
+
+    color:#FFD700;
+
+    font-size:70px;
+
+    margin-bottom:20px;
+
+    text-shadow:
+
+    0 0 15px gold,
+
+    0 0 30px gold;
+
+}
+
+.overlay p{
+
+    color:white;
+
+    font-size:25px;
+
+    line-height:2;
+
+    width:80%;
+
+    max-width:700px;
+
+    margin-bottom:50px;
+
+}
+
+
+/* ===========================
+   زر البداية
+=========================== */
+
+#startBtn{
+
+    border:none;
+
+    padding:18px 55px;
+
+    border-radius:50px;
+
+    font-size:26px;
+
+    cursor:pointer;
+
+    background:linear-gradient(45deg,#FFD700,#ffef8a);
+
+    color:#111;
+
+    transition:.4s;
+
+    font-weight:bold;
+
+    box-shadow:
+
+    0 0 30px rgba(255,215,0,.5);
+
+}
+
+
+#startBtn:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:
+
+    0 0 50px gold;
+
+}
+
+
+/* ===========================
+   صفحة الدعوة
+=========================== */
+
+#invitePage{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background-image:url("background.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+/* طبقة شفافة */
+
+.overlay2{
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,.55);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:auto;
+
+    padding:40px;
+
+}
+
+
+/* ===========================
+   أسماء العروسين
+=========================== */
+
+.names{
+
+    color:#FFD700;
+
+    font-size:65px;
+
+    margin-bottom:25px;
+
+    animation:fadeDown 2s;
+
+    text-shadow:
+
+    0 0 20px gold;
+
+}
+
+.names span{
+
+    color:white;
+
+}
+
+
+/* ===========================
+   العنوان
+=========================== */
+
+.overlay2 h2{
+
+    color:white;
+
+    font-size:28px;
+
+    margin-bottom:45px;
+
+}
+
+
+/* ===========================
+   الكروت
+=========================== */
+
+.card{
+
+    width:350px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    border-radius:25px;
+
+    padding:25px;
+
+    margin:12px;
+
+    text-align:center;
+
+    color:white;
+
+    transition:.5s;
+
+}
+/* ===========================================
+   أيقونات الكروت
+=========================================== */
+
+.card i{
+
+    font-size:38px;
+
+    color:#FFD700;
+
+    margin-bottom:15px;
+
+}
+
+.card h3{
+
+    font-size:24px;
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+/* ===========================================
+   تأثير عند مرور الماوس
+=========================================== */
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+    0 0 30px rgba(255,215,0,.4);
+
+}
+
+
+/* ===========================================
+   الأزرار
+=========================================== */
+
+.btn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:18px 40px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:linear-gradient(45deg,#d4af37,#f4d03f);
+
+    color:#111;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    transition:.4s;
+
+}
+
+.btn:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:
+
+    0 0 30px gold;
+
+}
+
+
+/* ===========================================
+   زر واتساب
+=========================================== */
+
+.whatsapp{
+
+    background:#25D366;
+
+    color:white;
+
+}
+
+.whatsapp:hover{
+
+    box-shadow:
+
+    0 0 25px #25D366;
+
+}
+
+
+/* ===========================================
+   Fade Down
+=========================================== */
+
+@keyframes fadeDown{
+
+0%{
+
+opacity:0;
+
+transform:
+
+translateY(-80px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:
+
+translateY(0);
+
+}
+
+}
+
+
+/* ===========================================
+   Fade Up
+=========================================== */
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:
+
+translateY(60px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:
+
+translateY(0);
+
+}
+
+}
+
+
+/* ===========================================
+   نبض زر البداية
+=========================================== */
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.05);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+#startBtn{
+
+animation:pulse 2s infinite;
+
+}
+
+
+/* ===========================================
+   Scroll جميل
+=========================================== */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#d4af37;
+
+border-radius:20px;
+
+}
+
+
+/* ===========================================
+   Responsive
+=========================================== */
+
+@media(max-width:768px){
+
+.overlay h1{
+
+font-size:45px;
+
+}
+
+.overlay h3{
+
+font-size:20px;
+
+}
+
+.overlay p{
+
+font-size:18px;
+
+width:95%;
+
+}
+
+.names{
+
+font-size:40px;
+
+}
+
+.overlay2 h2{
+
+font-size:22px;
+
+text-align:center;
+
+}
+
+.card{
+
+width:95%;
+
+padding:20px;
+
+}
+
+.card h3{
+
+font-size:20px;
+
+}
+
+.card p{
+
+font-size:18px;
+
+}
+
+.btn{
+
+width:90%;
+
+text-align:center;
+
+font-size:20px;
+
+}
+
+#startBtn{
+
+font-size:22px;
+
+padding:15px 40px;
+
+}
+
+}
+
+
+/* ===========================================
+   نهاية الملف
+=========================================== */
